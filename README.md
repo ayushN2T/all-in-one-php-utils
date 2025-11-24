@@ -1,7 +1,6 @@
 # Site Ops Utility
 
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Size](https://img.shields.io/badge/Size-Single%20File-blue?style=for-the-badge)
 ![Style](https://img.shields.io/badge/Style-Dark%20Mode-0f172a?style=for-the-badge)
 
@@ -72,8 +71,3 @@ A powerful, single-file PHP utility for managing website file operations directl
 > **ALWAYS DELETE THIS FILE AFTER USE.**
 > Do not leave it permanently on a public server without additional access protection (like Basic Auth or IP restriction).
 
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
